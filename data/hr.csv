@@ -1,0 +1,11 @@
+employee_id,department,salary,experience
+E001,IT,45000,2
+E002,HR,38000,3
+E003,Sales,42000,4
+E004,IT,60000,6
+E005,HR,40000,5
+E006,Sales,52000,7
+E007,IT,70000,8
+E008,Finance,48000,4
+E009,Finance,55000,6
+E010,Sales,58000,9

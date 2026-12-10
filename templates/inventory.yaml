@@ -1,0 +1,9 @@
+name: Inventory Analytics Report
+description: Stock levels and product category analysis
+charts:
+  - type: bar
+    x: category
+    y: stock
+  - type: scatter
+    x: price
+    y: stock

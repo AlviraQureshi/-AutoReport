@@ -1,0 +1,9 @@
+name: HR Analytics Report
+description: Employee salary and experience analysis
+charts:
+  - type: bar
+    x: department
+    y: salary
+  - type: scatter
+    x: experience
+    y: salary

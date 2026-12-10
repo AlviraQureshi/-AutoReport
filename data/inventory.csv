@@ -1,0 +1,11 @@
+product_id,category,stock,price
+P001,Electronics,120,15000
+P002,Furniture,45,8500
+P003,Stationery,300,50
+P004,Electronics,80,22000
+P005,Furniture,60,12000
+P006,Stationery,500,30
+P007,Electronics,95,18000
+P008,Furniture,35,9500
+P009,Stationery,250,40
+P010,Electronics,150,12000

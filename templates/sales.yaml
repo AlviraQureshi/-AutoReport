@@ -1,0 +1,12 @@
+name: Sales Analytics Report
+description: Sales performance and regional analysis
+charts:
+  - type: bar
+    x: region
+    y: sales
+  - type: line
+    x: date
+    y: sales
+  - type: scatter
+    x: quantity
+    y: sales
