@@ -131,6 +131,3 @@ The main objective of AutoReport is to automate repetitive data analysis and rep
 
 GitHub: [https://github.com/AlviraQureshi](https://github.com/AlviraQureshi)
 
----
-
-*Developed as part of the Code-e-Nova Internship Project. do i need to paste this all*
